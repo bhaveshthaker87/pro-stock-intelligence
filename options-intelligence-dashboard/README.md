@@ -3,7 +3,7 @@
 This directory is a standalone browser dashboard. It is separate from the PRO STOCK INTELLIGENCE Android application: it does not modify, import, embed, or depend on Android app code.
 
 ## Run
-Open `index.html` in a modern browser. No build step or local server is required for the current static prototype.
+Because the dashboard now uses ES modules, serve this directory over HTTP (do not open the file directly): run `python -m http.server 8000` here, then open `http://localhost:8000`.
 
 ## Included
 - Independent overview and data-validation workspaces
