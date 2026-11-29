@@ -3,7 +3,7 @@
 This directory is a standalone browser dashboard. It is separate from the PRO STOCK INTELLIGENCE Android application: it does not modify, import, embed, or depend on Android app code.
 
 ## Run
-Open \`index.html\` in a modern browser. No build step or local server is required for the current static prototype.
+Open `index.html` in a modern browser. No build step or local server is required for the current static prototype.
 
 ## Included
 - Independent overview and data-validation workspaces
@@ -14,11 +14,14 @@ Open \`index.html\` in a modern browser. No build step or local server is requir
 - Historical options backtesting requirements and validation protocol
 - Local audit log and CSV export
 
+## PRO OPTIONS V3 implementation specification
+See [PRO_OPTIONS_V3_10_OF_10_IMPLEMENTATION_PROMPT.md](./PRO_OPTIONS_V3_10_OF_10_IMPLEMENTATION_PROMPT.md) for the complete engineering brief, architecture, live-data integrity rules, direct-click Gainers/Losers workflow, risk engine, tests, backtesting qualification and release gates.
+
 ## Data and safety boundaries
-- No live NSE/broker API is connected.
+- No live NSE/broker API is connected in this prototype.
 - Example chain rows are synthetic and clearly labelled.
 - Imported CSV data is not certified as exchange-originated.
-- No order placement, broker authentication, or automated BUY/SELL signal is implemented.
+- No broker login, order placement, or automated execution is implemented.
 - No historical backtest performance is claimed.
 - Provider credentials must be held server-side when an authorized feed is later integrated; never place API secrets in browser JavaScript.
 
