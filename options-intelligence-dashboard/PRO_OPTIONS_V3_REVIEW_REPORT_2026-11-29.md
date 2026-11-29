@@ -58,7 +58,7 @@ Prompt/documentation quality is improved; software quality has not yet been upgr
 - Added an autonomous expert execution prompt and documented the test command.
 
 ### Verification status
-- GitHub Actions workflow was created and triggered for this PR. At the time of this report update, its run status must be checked before claiming tests passed.
+- Dedicated GitHub Actions run [#4](https://github.com/bhaveshthaker87/pro-stock-intelligence/actions/runs/46243684063) completed successfully; its `Run deterministic options core tests` step passed. The suite contains 5 top-level Node tests.
 - No local test execution is claimed from this connector session.
 - No live provider, complete F&O movers, direct-click analysis, validated live signal engine or historical options backtest has been implemented.
 
