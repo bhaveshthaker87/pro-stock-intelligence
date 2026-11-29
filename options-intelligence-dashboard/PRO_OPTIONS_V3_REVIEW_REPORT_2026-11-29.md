@@ -45,3 +45,27 @@ The implementation prompt has been revised to v2 with:
 
 ## Honest quality assessment
 Prompt/documentation quality is improved; software quality has not yet been upgraded by this documentation-only commit. Current live-data and signal readiness remains NOT IMPLEMENTED. Do not call the product 10/10 or live-trading-ready.
+
+
+## Execution update — 2026-11-29
+
+### Implemented in this pass
+- Added `options-core.js` with RFC-style quoted CSV parsing, file-size guard, option-chain field/duplicate/crossed-market validation and pure premium-risk sizing.
+- Updated Risk Manager defaults to ₹5,000 capital, 2% risk input (hard maximum 2%), ₹100 hard cap and premium stop selector 20% / 25% / 30%.
+- Risk calculation now uses entry premium × stop percentage × verified integer lot size, adds cost buffer and rejects fractional lots or risk settings above 2%.
+- Added Node built-in test suite for CSV quoted commas/escaped quotes, malformed CSV, duplicate/crossed chain rows, ₹100 cap and integer-lot / risk boundary cases.
+- Added a dedicated GitHub Actions workflow for the options core test suite, independent of the Android APK workflow.
+- Added an autonomous expert execution prompt and documented the test command.
+
+### Verification status
+- GitHub Actions workflow was created and triggered for this PR. At the time of this report update, its run status must be checked before claiming tests passed.
+- No local test execution is claimed from this connector session.
+- No live provider, complete F&O movers, direct-click analysis, validated live signal engine or historical options backtest has been implemented.
+
+### Remaining known work
+- Inspect and complete browser integration testing for the module-based dashboard.
+- Expand test coverage for Black–Scholes parity vectors, PCR, payoff/break-even and provider freshness.
+- Improve chain validation UX so all errors and provenance blockers are surfaced, not only counts.
+- Verify imported data timestamp/provenance and prevent any unverified CSV from passing execution gates.
+- Implement authorized provider adapters only after legal entitlement and server-side credential configuration.
+- Implement full F&O movers, selected-symbol analysis, paper ledger and point-in-time backtesting only when valid data is available.
