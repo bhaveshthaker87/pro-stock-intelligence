@@ -1,0 +1,20 @@
+name: PRO OPTIONS V3 core tests
+on:
+  pull_request:
+    paths:
+      - "options-intelligence-dashboard/**"
+      - ".github/workflows/options-core-tests.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  options-core-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run deterministic options core tests
+        working-directory: options-intelligence-dashboard
+        run: node --test tests/*.test.mjs
