@@ -2,7 +2,7 @@
 export function parseCsvRecords(input) {
   if (typeof input !== "string") throw new TypeError("CSV input must be text");
   if (input.length > 5_000_000) throw new Error("CSV exceeds the 5 MB safety limit");
-  const text = input.replace(/^\\uFEFF/, "");
+  const text = input.replace(/^\uFEFF/, "");
   const rows = []; let row = [], field = "", quoted = false;
   for (let i = 0; i < text.length; i++) {
     const ch = text[i];
@@ -34,7 +34,7 @@ export function validateOptionChain(rows) {
   let crossedMarkets = 0;
   rows.forEach((x, i) => {
     const n = i + 1;
-    if (!x.expiry || !/^\\d{4}-\\d{2}-\\d{2}$/.test(x.expiry)) errors.push(`Row ${n}: expiry must be YYYY-MM-DD`);
+    if (!x.expiry || !/^\d{4}-\d{2}-\d{2}$/.test(x.expiry)) errors.push(`Row ${n}: expiry must be YYYY-MM-DD`);
     if (!(Number.isFinite(x.strike) && x.strike > 0)) errors.push(`Row ${n}: strike must be positive and finite`);
     if (!["CE", "PE"].includes(x.type)) errors.push(`Row ${n}: type must be CE or PE`);
     if (!(Number.isFinite(x.ltp) && x.ltp >= 0)) errors.push(`Row ${n}: LTP must be finite and non-negative`);
