@@ -15,7 +15,7 @@ Open `index.html` in a modern browser. No build step or local server is required
 - Local audit log and CSV export
 
 ## PRO OPTIONS V3 implementation specification
-See [PRO_OPTIONS_V3_10_OF_10_IMPLEMENTATION_PROMPT.md](./PRO_OPTIONS_V3_10_OF_10_IMPLEMENTATION_PROMPT.md) for the complete engineering brief, architecture, live-data integrity rules, direct-click Gainers/Losers workflow, risk engine, tests, backtesting qualification and release gates.
+See [PRO_OPTIONS_V3_10_OF_10_IMPLEMENTATION_PROMPT.md](./PRO_OPTIONS_V3_10_OF_10_IMPLEMENTATION_PROMPT.md) for the expert v2 implementation contract, defect remediation, risk rules, test matrix and staged release gates. See [PRO_OPTIONS_V3_REVIEW_REPORT_2026-11-29.md](./PRO_OPTIONS_V3_REVIEW_REPORT_2026-11-29.md) for the evidence-based source review and current blockers.
 
 ## Data and safety boundaries
 - No live NSE/broker API is connected in this prototype.
