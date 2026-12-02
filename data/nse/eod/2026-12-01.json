@@ -1,0 +1,10 @@
+{
+  "tradingDate": "2026-12-01",
+  "fetchedAt": "2026-12-02T12:36:37.151158+00:00",
+  "source": "NSE CM-UDiFF Common Bhavcopy Final",
+  "sourceUrl": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261201_F_0000.csv.zip",
+  "marketDataStatus": "EOD",
+  "rowCount": 2791,
+  "sha256": "4b6347249888278c4aada8927d466c95098bd3010eba1fc824706686a9fd521d",
+  "file": "2026-12-01.csv"
+}
